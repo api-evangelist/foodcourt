@@ -64,23 +64,86 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FoodCourt is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+FoodCourt is a technology platform that connects diners with local restaurants, offering a seamless ordering experience through its mobile app and web interface. The company focuses on providing real-time menu updates, personalized recommendations, and integrated payment solutions, aiming to enhance the overall dining experience for both consumers and restaurant partners. Backed by Y Combinator, FoodCourt continues to expand its services across multiple regions, emphasizing reliability, security, and user-friendly design.
 
-**Areas:** Company
+**Areas:** Company · FoodTech · Ordering · MobileApp · Restaurants
 
 ## FoodCourt on APIs.io
 
 Everything profiled for FoodCourt is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/foodcourt/](https://apis.io/providers/foodcourt/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [FoodCourt Domain Security](https://apis.io/security/foodcourt/foodcourt-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.getfoodcourt.com)
+- [Blog](https://www.getfoodcourt.com/blog)
+- [Terms of service](https://www.getfoodcourt.com/terms-and-conditions)
+- [Privacy policy](https://www.getfoodcourt.com/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/foodcourt/](https://apis.io/providers/foodcourt/).
+**Kin Score 0.8** — minimal · rubric 0.42.1 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 26.8 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 2.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/foodcourt/](https://apis.io/providers/foodcourt/).
 
 ## How this profile is made
 
